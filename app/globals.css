@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-colors duration-200;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-600 text-white hover:bg-primary-700;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-600 text-white hover:bg-gray-700;
+  }
+  
+  .card {
+    @apply bg-gray-800 border border-gray-700 rounded-xl p-6 shadow-lg;
+  }
+  
+  .status-badge {
+    @apply px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .status-operational {
+    @apply bg-green-100 text-green-600;
+  }
+  
+  .status-maintenance {
+    @apply bg-yellow-100 text-yellow-600;
+  }
+  
+  .status-out-of-order {
+    @apply bg-red-100 text-red-600;
+  }
+  
+  .status-active {
+    @apply bg-green-100 text-green-600;
+  }
+  
+  .status-expired {
+    @apply bg-red-100 text-red-600;
+  }
+  
+  .status-suspended {
+    @apply bg-yellow-100 text-yellow-600;
+  }
+}
